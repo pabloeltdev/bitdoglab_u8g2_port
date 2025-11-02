@@ -50,7 +50,7 @@ add_subdirectory(bitdoglab_joystick)
 add_subdirectory(bitdoglab_u8g2_port)
 
 # Incorpora a biblioteca ao projeto
-target_link_libraries([projeto] # ATENÇÂO: substitua pelo nome do projeto
+target_link_libraries([projeto] # ATENÇÃO: substitua pelo nome do projeto
         u8g2
         bitdoglab_joystick
         bitdoglab_u8g2_port
@@ -94,7 +94,7 @@ int main()
 
 ## Créditos
 
-Esse projeto é possível graças, principalmente, aos seguintes softwares ou produtos:
+Este projeto é possível principalmente graças aos seguintes softwares ou produtos:
 
 - [BitDogLab](https://github.com/BitDogLab/BitDogLab/)
 - [Pico SDK](https://github.com/raspberrypi/pico-sdk)
