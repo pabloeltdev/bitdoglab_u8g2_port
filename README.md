@@ -90,6 +90,7 @@ int main()
     }
 }
 ```
+> ℹ️ Consulte a [documentação da U8g2](https://github.com/olikraus/u8g2/wiki/u8g2reference) para aprender a usar a biblioteca.
 
 ## Créditos
 
